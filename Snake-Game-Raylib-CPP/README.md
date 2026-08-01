@@ -209,7 +209,7 @@ Retro-Snake/
 1. Clone the repository
 
 ```
-git clone https://github.com/Laiba-Ahmad1/Snake-Game-Raylib-CPP.git
+git clone https://github.com/Alina-ahmad/Snake-Game-Raylib-CPP.git
 ```
 
 2. Open the project.
